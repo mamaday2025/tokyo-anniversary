@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background: Dark Coffee -->
+  <rect width="512" height="512" rx="120" fill="#4a4238"/>
+  
+  <!-- Ears -->
+  <circle cx="140" cy="180" r="60" fill="#b08968"/>
+  <circle cx="372" cy="180" r="60" fill="#b08968"/>
+  <circle cx="140" cy="180" r="40" fill="#967259"/>
+  <circle cx="372" cy="180" r="40" fill="#967259"/>
+
+  <!-- Head: Camel -->
+  <circle cx="256" cy="280" r="150" fill="#b08968"/>
+  
+  <!-- Muzzle: Beige -->
+  <ellipse cx="256" cy="320" rx="60" ry="45" fill="#f4f1ea"/>
+  
+  <!-- Nose -->
+  <circle cx="256" cy="305" r="18" fill="#4a4238"/>
+  
+  <!-- Eyes -->
+  <circle cx="210" cy="270" r="12" fill="#4a4238"/>
+  <circle cx="302" cy="270" r="12" fill="#4a4238"/>
+  
+  <!-- Cheeks -->
+  <circle cx="180" cy="320" r="20" fill="#e5a896" opacity="0.6"/>
+  <circle cx="332" cy="320" r="20" fill="#e5a896" opacity="0.6"/>
+</svg>
